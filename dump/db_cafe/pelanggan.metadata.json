@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"idPelanggan":{"$numberInt":"1"}},"name":"idPelanggan_1","unique":true}],"uuid":"f569d0f3e1904cc590b65d15d00e7041","collectionName":"pelanggan","type":"collection"}
